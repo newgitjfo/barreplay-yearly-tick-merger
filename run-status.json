@@ -1,23 +1,7 @@
 {
-  "status": "failure",
-  "run_id": "47346492743",
-  "run_url": "https://github.com/newgitjfo/barreplay-yearly-tick-merger/actions/runs/47346492743",
-  "commit": "a5cb0a12112be87bdf2a31a786af3a015ff4b893",
-  "finished_utc": "2026-12-04T13:45:23.329653+00:00",
-  "test_log_tail": "[2/2] 2026-01-02 checked and merged (1 ticks)\nSUCCESS: EURUSD_2026.zip | 3 ticks | 166 ZIP bytes\nok\ntest_exact_format_same_timestamp (test_merge_year.Tests.test_exact_format_same_timestamp) ... ok\ntest_identical_block_skipped_only_as_whole (test_merge_year.Tests.test_identical_block_skipped_only_as_whole) ... ok\ntest_merge_hour_and_day (test_merge_year.Tests.test_merge_hour_and_day) ... ok\ntest_no_overwrite (test_merge_year.Tests.test_no_overwrite) ... ok\ntest_nonfinite_price (test_merge_year.Tests.test_nonfinite_price) ... ok\ntest_normalize_conflicting_overlap_rejected (test_merge_year.Tests.test_normalize_conflicting_overlap_rejected) ... ok\ntest_normalize_identical_whole_blocks_only (test_merge_year.Tests.test_normalize_identical_whole_blocks_only) ... ok\ntest_normalize_split_hour_joins_without_dedup_ticks (test_merge_year.Tests.test_normalize_split_hour_joins_without_dedup_ticks) ... ok\ntest_normalize_whole_day_to_hourly (test_merge_year.Tests.test_normalize_whole_day_to_hourly) ... ok\ntest_reversed_hours_fail (test_merge_year.Tests.test_reversed_hours_fail) ... ok\ntest_unsorted_ticks (test_merge_year.Tests.test_unsorted_ticks) ... ok\ntest_wrong_daily_name (test_merge_year.Tests.test_wrong_daily_name) ... ok\n\n----------------------------------------------------------------------\nRan 18 tests in 0.014s\n\nOK",
-  "merge_log_tail": "[266/284] 2026-11-06 checked and merged (111,488 ticks)\n[267/284] 2026-11-08 checked and merged (3,665 ticks)\n[268/284] 2026-11-09 checked and merged (63,988 ticks)\n[269/284] 2026-11-10 checked and merged (81,905 ticks)\n[270/284] 2026-11-11 checked and merged (64,915 ticks)\n[271/284] 2026-11-12 checked and merged (88,655 ticks)\n[272/284] 2026-11-13 checked and merged (83,610 ticks)\n[273/284] 2026-11-15 checked and merged (2,462 ticks)\n[274/284] 2026-11-16 checked and merged (74,443 ticks)\n[275/284] 2026-11-17 checked and merged (92,820 ticks)\n[276/284] 2026-11-18 checked and merged (91,589 ticks)\n[277/284] 2026-11-19 checked and merged (106,273 ticks)\n[278/284] 2026-11-20 checked and merged (109,079 ticks)\n[279/284] 2026-11-22 checked and merged (4,176 ticks)\n[280/284] 2026-11-23 checked and merged (113,335 ticks)\n[281/284] 2026-11-24 checked and merged (101,569 ticks)\n[282/284] 2026-11-25 checked and merged (162,678 ticks)\n[283/284] 2026-11-26 checked and merged (83,155 ticks)\n[284/284] 2026-11-27 checked and merged (106,339 ticks)\nSUCCESS: EURUSD_2026.zip | 17,879,520 ticks | 82,405,949 ZIP bytes",
-  "publish_log_tail": "ERROR: Output already exists in this release. Choose a new tag or explicitly enable overwrite.",
-  "symbol": "EURUSD",
-  "year": 2026,
-  "daily_files": 284,
-  "ticks": 17879520,
-  "hourly_blocks": 5661,
-  "first_tick_utc": "2026-01-01T22:04:01.135Z",
-  "last_tick_utc": "2026-11-27T21:59:59.032Z",
-  "bin_bytes": 429131124,
-  "zip_bytes": 82405949,
-  "bin_sha256": "91959c83c0b9ace27fe8cf8521a9880d0f8cd37476af9da9a8239f17dcd67d7e",
-  "zip_sha256": "5a53be42a65c4be61c7b14e092f64497277013ccee176f8338729d7a0cc47733",
-  "source_revision": "f89b564410604a89e52ef2ca178bd3711d855604",
-  "zip_file": "EURUSD_2026.zip"
+  "status": "running",
+  "run_id": "47346813369",
+  "run_url": "https://github.com/newgitjfo/barreplay-yearly-tick-merger/actions/runs/47346813369",
+  "commit": "5c113ff53514012798c292254e86f08a1b10437a",
+  "finished_utc": "2026-12-04T13:45:31.784449+00:00"
 }
